@@ -40,7 +40,7 @@
 </div>
 
 - Pixel spacing: CT와 같은 의료데이터에서 한 픽셀의 크기
-- Slice thickness는 CT 데이터 각 절편의 두께. 
+- Slice thickness: CT 데이터 각 절편의 두께
   - 두께가 클수록 인체의 구조를 넓게 보여주지만 슬라이스 간격 간의 정보가 부족할 수 있어 적절한 두께를 선택하는 것이 좋다. 
 - Pixel spacing과 Slice thickness 모두 mm 단위로 표현
 - Image Orientation (Patient): DICOM에서 의료 이미지가 환자의 실제 물리적인 공간에서 어떻게 위치하는지를 나타내는 메타 데이터
