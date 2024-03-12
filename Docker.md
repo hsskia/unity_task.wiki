@@ -5,8 +5,8 @@
 ## Docker 구성
 - Docker는 크게 Image, Registry, Repository로 구성
 - Image: Registry에 저장되어 있는 파일이나 프로그램
-- Repository: Registry내의 도커 이미지가 저장되는 공간. 이미지 이름이 사용되기도 하고, Github 레포지토리와 유사한 개념으로 생각하면 쉽다. 
-- Registry: image가 관리되는 공간으로 특별히 다른 것을 지정하지 안으면 도커 허브라는 원격 저장소를 기본 레지스트리로 설정. 도커 허브 외에도 회사 내부용 레지스트리나 Private Docker Hub등을 사용할 수 있다.
+- Repository: Registry 내의 도커 이미지가 저장되는 공간. 이미지 이름이 사용되기도 하고, Github 레포지토리와 유사한 개념으로 생각하면 쉽다. 
+- Registry: image가 관리되는 공간으로 특별히 다른 것을 지정하지 않으면 도커 허브라는 원격 저장소를 기본 레지스트리로 설정. 도커 허브 외에도 회사 내부용 레지스트리나 Private Docker Hub등을 사용할 수 있다.
 - 쉽게 말하면 Registry는 Github, Repository는 Github Repository, Image는 Registry 내부에 있는 파일이나 프로그램
 
 <div align="center">
