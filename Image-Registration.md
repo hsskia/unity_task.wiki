@@ -13,11 +13,9 @@
 
 3) Transformation Matrix 예측: 매칭된 특징점을 바탕으로 transformation matrix를 생성
 
-4) Registration: transformation matrix를 활용하여 정합 수행
+4) Resample: transformation matrix를 활용하여 정합 수행
 
 5) 영상을 가장 잘 registration 하는 transformation matrix를 찾을 때까지 최적화 반복
-
-
 
 
 <div align="center">
@@ -26,3 +24,6 @@
   <br>
   </p>
 </div>
+
+## Reference
+- [Registration 블로그](https://pebpung.github.io/registration/2022/01/30/Registration-1.html)
