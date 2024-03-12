@@ -12,7 +12,7 @@
   - Coronal Plane: 인체를 앞뒤로 나누는 면 
   - Transverse Plane: 인체를 상하로 나누는 면 
 
-- Anatomical directions: 해부학적 방향 신
+- Anatomical directions: 해부학적 방향
   - Anterior(or Ventral): 신체의 전면 
   - Posterior(or Dorsal): 후면 
   - Cranial(두개골): 최상위
