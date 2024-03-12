@@ -190,7 +190,7 @@ GraphQL은 페이스북에서 개발한 데이터 쿼리 언어로 웹에서 데
 - XR(eXtended Reality): AR, VR, MR을 모두 포함하고 현실 공간에 배치된 가상의 물체를 조작하는 기술 
 
 
-## Image Reference
+### Image Reference
 - [transform matrix 이미지](https://inyongs.tistory.com/132)
 - [해부학 자세 이미지](https://m.blog.naver.com/ghippieyogi/220715767904)
 - [DICOM 이미지](https://artiiicy.tistory.com/63)
