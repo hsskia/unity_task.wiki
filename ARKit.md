@@ -1,0 +1,1 @@
+IOS를 위한 Apple의 AR 개발 플랫폼. IOS11 이상을 요구하고 개발을 위해 Mac에 IOS 앱 개발을 위한 개발환경인 Xcode를 설치해야한다. ARKit은 다른 IOS 프레임워크와 결합되어 애니메이션을 만들거나(SceneKit), ML 모델을 적용(Core ML) 하는 등 다양한 task를 수행할 수 있다.
