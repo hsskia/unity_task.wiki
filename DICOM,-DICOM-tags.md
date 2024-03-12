@@ -27,7 +27,7 @@
   - Anatomical coordinate system: 해부학적 좌표계. 머리와 발(Superior and Inferior), 전면과 후면(Anterior and Posterior), 좌우(Left and Right)를 분리하는 plane에 따라 표현 
     - LPS(Left, Posterior, Superior): DICOM에서 주로 사용. 오른쪽으로부터 왼쪽면, 전방으로부터 후방면, 하부로부터 상부면의 방향을 갖는 좌표계 
     - LPS를 P축 방향으로 90도 눕히면 World coordinate system과 같은 좌표로 표현 가능
-    - RAS(Right, Anterior, Sperior): 좌우/전후면이 LPS와 반대인 방법으로 좌표를 표현
+    - RAS(Right, Anterior, Superior): 좌우/전후면이 LPS와 반대인 방법으로 좌표를 표현
   - Image coordinate system: ijk로 좌표를 표현하는 방법. 인덱스 i는 좌에서 우, j는 위에서 아래, k는 전방에서 후방으로 표현
 
 (왼쪽부터 World/Anatomical/Image coordinate system)
