@@ -1,7 +1,7 @@
 - Point Cloud Registration: 다양한 시점이나 센서에서 수집한 point cloud 데이터를 정렬하여 하나의 공간상에 표현하는 기법
   - Point Cloud는 2D 데이터와는 달리 정형화 되어있지 않고 순서도 무작위로 표현되기때문에 point간의 관계를 파악하기가 어렵다. 
   - 데이터를 가장 잘 정렬하는 transformation matrix를 찾는 것이 중요
-  - 서로 대응되는 point를 찾기위해서 ICP, SURF 등과 같은 방법들을 사용
+  - ICP, SURF 등과 같은 방법들을 사용
 
 <div align="center">
   <p>
