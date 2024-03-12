@@ -1,6 +1,7 @@
 - 크기, 위치, 각도가 다른 이미지들을 매칭 시켜주는 영상 정합 task. 
-- 매칭을 위해서 영상 간의 연관 관계를 나타내는 최적의 transformation function(matrix)을 찾는 것이 목표
-- 두 영상의 차이를 최소화시키는 transformation function이 optimal
+- 매칭을 위해서 영상 간의 연관 관계를 나타내는 최적의 transformation matrix를 찾는 것이 목표
+- 최적의 transformation matrix는 두 영상의 차이를 최소화시키는 matrix이다.
+
 
 <div align="center">
   <p>
