@@ -1,10 +1,10 @@
 ## Image Registration 특징
-- 크기, 위치, 각도가 다른 이미지들을 매칭 시켜주는 영상 정합 task. 
+- 크기, 위치, 각도가 다른 이미지들을 매칭 시켜주는 영상 정합 task.
 - 매칭을 위해서 영상 간의 연관 관계를 나타내는 최적의 transformation matrix를 찾는 것이 목표
-- 최적의 transformation matrix는 두 영상의 차이를 최소화시키는 matrix이다.
+- 최적의 transformation matrix는 두 영상의 차이를 최소화 시키는 matrix
 - 움직이는 영상: moving/source image
 - 고정된 영상: fixed/target/reference image
-- 정합 완료 영상: Moved/Result/Transformed image
+- 정합 완료 영상: moved/result/transformed image
 
 ## Image Registration 과정
 1) 특징점 추출: 각 이미지에서 특징적인 포인트나 패턴 추출
