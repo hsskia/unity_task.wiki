@@ -1,0 +1,1 @@
+3차원 공간상에 퍼져 있는 여러 point들의 집합. 다양한 좌표 정보를 모아둔 point cloud로 3차원 공간을 표현할 수 있고, 이를 기반으로 classification, detection, segmentation의 task를 수행할 수 있다.
