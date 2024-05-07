@@ -52,11 +52,13 @@
 
 
 - Pixel spacing 과 Slice thickness 모두 mm 단위로 표현
-- Image Orientation (Patient): DICOM 에서 의료 이미지가 환자의 실제 물리적인 공간에서 어떻게 위치하는지를 나타내는 메타 데이터
+- Image Orientation (Patient): DICOM 에서 의료 영상이 어떤 방향으로 촬영되었는지를 나타내는 tag
   - DICOM tag로는 (0020, 0037)
   - "Ax, Ay, Az, Bx, By, Bz" 6개의 elements
-  - 의료 이미지를 실제 환자 위치에 일치 시키기 위해서는 어떠한 변환이 필요하기 때문에 주어진 의료 영상 좌표에 이 Image Orientation (Patient)를 적용
-- Patient Position: Patient position 은 의료 영상 촬영시 촬영 공간에 대한 환자의 상대적인 위치이다. 정확한 좌표라기 보다는 환자의 촬영 방향의 개념이다. Supine 은 환자가 천장을 마주본 상태, prone 은 엎드린 상태, decubitus 는 환자가 측면을 본 상태이다.
+  - Axial: (1,0,0,0,1,0) 좌,후방 좌표
+  - Sagittal: (0,1,0,0,0,-1) 후방, 하부 좌표 
+  - Coronal: (1,0,0,0,0,-1) 좌, 하부 좌표
+- Patient Position: Patient position 은 의료 영상 촬영시 촬영 공간에 대한 환자의 상대적인 위치 tag. 정확한 좌표라기 보다는 환자의 촬영 자세의 개념이다. Supine 은 환자가 천장을 마주본 상태, prone 은 엎드린 상태, decubitus 는 환자가 측면을 본 상태이다.
   - HFP: Head First-Prone
   - HFS: Head First-Supine
   - FFDR: Feet First-Decubitus Right
