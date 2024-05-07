@@ -39,9 +39,9 @@
   </p>
 </div>
 
-- Pixel spacing: CT와 같은 의료데이터에서 한 픽셀의 크기
+- Pixel spacing: CT 와 같은 의료데이터에서 한 픽셀의 크기
 - Slice thickness: CT 데이터 각 절편의 두께
-  - 두께가 클수록 인체의 구조를 넓게 보여주지만 슬라이스 간격 간의 정보가 부족할 수 있어 적절한 두께를 선택하는 것이 좋다. 
+  - 두께가 클수록 인체에서 나오는 signal 이 커지고 noise 가 줄어들지만 해상도가 떨어지기때문에 적절한 두께를 선택하는 것이 좋다. 
 
 <div align="center">
   <p>
@@ -51,17 +51,13 @@
 </div>
 
 
-- Pixel spacing과 Slice thickness 모두 mm 단위로 표현
-- Image Orientation (Patient): DICOM에서 의료 이미지가 환자의 실제 물리적인 공간에서 어떻게 위치하는지를 나타내는 메타 데이터
+- Pixel spacing 과 Slice thickness 모두 mm 단위로 표현
+- Image Orientation (Patient): DICOM 에서 의료 이미지가 환자의 실제 물리적인 공간에서 어떻게 위치하는지를 나타내는 메타 데이터
   - DICOM tag로는 (0020, 0037)
   - "Ax, Ay, Az, Bx, By, Bz" 6개의 elements
   - 의료 이미지를 실제 환자 위치에 일치 시키기 위해서는 어떠한 변환이 필요하기 때문에 주어진 의료 영상 좌표에 이 Image Orientation (Patient)를 적용
-- Patient Position: Patient position은 의료 영상에서 환자가 어떤 위치에 있는지를 나타내고 9가지 위치로 나타낼 수 있다. Or DICOM에서 환자의 실제 위치를 나타내는 좌표. 
-  - Supine: 환자가 등을 눕힌 상태로 촬영
-  - Prone: 복부를 눕힌 상태 촬영
-  - Erect: 환자가 서있는 상태
-  - Decubitus: 좌 혹은 우 측면으로 누워있는 상태
-  - Head First: 머리 먼저 촬영
-  - Feet First: 발 먼저 촬영
-  - Right Side: 오른쪽 먼저 촬영
-  - Left Side: 왼쪽 먼저 촬영
+- Patient Position: Patient position 은 의료 영상 촬영시 촬영 공간에 대한 환자의 상대적인 위치이다. 정확한 좌표라기 보다는 환자의 촬영 방향의 개념이다. Supine 은 환자가 천장을 마주본 상태, prone 은 엎드린 상태, decubitus 는 환자가 측면을 본 상태이다.
+  - HFP: Head First-Prone
+  - HFS: Head First-Supine
+  - FFDR: Feet First-Decubitus Right
+  등등
